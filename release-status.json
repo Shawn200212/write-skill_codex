@@ -1,0 +1,9 @@
+{
+  "checked_on": "2026-11-11",
+  "platform": "codex",
+  "core": "write-skill_codex-core",
+  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "source_sha256": {
+    "write-skill": "2d333db7ec770168ccb8fac2982850b3865f83fee8373829d47563bb96545157"
+  }
+}
