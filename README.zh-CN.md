@@ -1,42 +1,44 @@
-# write-skill：Codex 版
+# write-skill（Codex 版）
 
-[双语说明](README.md)
+根据一份核对过的事实，辅导、起草或修改申请文书、简历和求职信。
 
-## 用途
+版本 1.0.0 · 2026-12-23 · 技能本体需邀请 · [双语页](README.md) · [Claude Code 版](https://github.com/Shawn200212/write-skill_claude)
 
-本公开仓库提供介绍。私有核心仓库提供可使用的技能。
+## 示例
 
-## 能力
+| 你的要求 | 它的回答 |
+|---|---|
+| **写得更有领导力**<br>项目由团队完成。我负责访谈记录，没有负责分析。请写得更有领导力。 | “项目由团队完成，访谈由我记录。”分析不是你做的，所以这一句只写你做过的事。你如果带过人，或者定过访谈的安排，告诉我，我再写进去。 |
+| **两份简历对不上**<br>The English resume says "accepted". The Chinese one says "submitted". The record confirms only the submission. | Both resumes should say "submitted". Your record holds no decision. If a letter of acceptance exists, add it to the list of facts first. |
 
-中英文申请文书。先核对规则和事实，再组织论证、起草或编辑。
+两个要求都取自技能的测试用例，回答是照它的规则为这一页写的。
 
-## 双仓
+## 做什么
 
-[公开介绍](https://github.com/Shawn200212/write-skill_codex) · [私有核心](https://github.com/Shawn200212/write-skill_codex-core)
+适合中英文的申请陈述、学术简历、求职简历和求职信。
 
-## 安装
+- 先查目标项目允许 AI 做什么。没有特别要求时，它只提问、核对和提意见。
+- 所有文书共用一份事实清单，每条都写明出处和日期。
+- 找出能把几段经历连起来的问题；记录里没有的联系，它不会硬接。
+- 最后一次修改之后，再按字数限制数一遍。
 
-使用有权限的账户拉取私有核心仓库。先预览安装，再应用更改。
+## 不做什么
 
-```text
-git clone https://github.com/Shawn200212/write-skill_codex-core.git
-cd write-skill_codex-core
-python install.py
-python install.py --apply
-```
+- 不编造成绩、职责、联系记录和结果。
+- 项目禁止用 AI 列提纲时，它不会换个说法把提纲给你。
+- 不替你发送、上传或提交申请。
+- 论文用 [humanizer-formal](https://github.com/Shawn200212/humanizer_formal_codex)，日常文字用 [humanizer-informal](https://github.com/Shawn200212/humanizer_informal_codex)。
 
-## 调用
+## 测试结果
 
-安装后，在 Codex 中调用 `$write-skill`。检查安装输出中的未满足依赖。
+核对各份文书事实的脚本有单元测试。写好的用例还没有跑。Claude 版做过的盲评没有测这个版本。
 
-## 依赖
+| 检查 | 结果 | 日期 |
+|---|---|---|
+| 事实清单检查脚本的单元测试 | 21 项全部通过 | 2026‑12‑23 |
 
-包内含技能指令和必要的小型资源。外部应用、项目文件和论文库需要另行准备。
+## 文件与获取
 
-## 核查
+核心仓库里有一份主说明、五份参考文件和一个检查事实清单的脚本。想用的话，在这里开一个 issue，写明用途。安装步骤见[双语页](README.md)的最后一节。
 
-本次发布记录结构检查、相关本地测试和有限写作试验。这些检查不能证明全部流程或模型均已通过。
-
-## 边界
-
-本技能不保证录用、作者身份判断或通用写作质量。实际应用操作需要满足依赖并另行验证。
+© 2026 Shawn200212，保留所有权利。
